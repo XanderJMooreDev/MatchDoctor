@@ -40,6 +40,7 @@
   "name":"Match Doctor",
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"title_font","path":"fonts/title_font/title_font.yy",},},
     {"id":{"name":"drop_marker","path":"objects/drop_marker/drop_marker.yy",},},
     {"id":{"name":"obj_bird_menu_button","path":"objects/obj_bird_menu_button/obj_bird_menu_button.yy",},},
     {"id":{"name":"obj_bird_menu_manager","path":"objects/obj_bird_menu_manager/obj_bird_menu_manager.yy",},},
