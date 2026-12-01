@@ -35,7 +35,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Match Doctor",
   "resources":[
@@ -162,6 +162,7 @@
     {"id":{"name":"spr_temp_hartman","path":"sprites/spr_temp_hartman/spr_temp_hartman.yy",},},
     {"id":{"name":"spr_temp_health","path":"sprites/spr_temp_health/spr_temp_health.yy",},},
     {"id":{"name":"spr_temp_home","path":"sprites/spr_temp_home/spr_temp_home.yy",},},
+    {"id":{"name":"spr_temp_map","path":"sprites/spr_temp_map/spr_temp_map.yy",},},
     {"id":{"name":"spr_temp_path","path":"sprites/spr_temp_path/spr_temp_path.yy",},},
     {"id":{"name":"spr_temp_play","path":"sprites/spr_temp_play/spr_temp_play.yy",},},
     {"id":{"name":"spr_temp_stair","path":"sprites/spr_temp_stair/spr_temp_stair.yy",},},
