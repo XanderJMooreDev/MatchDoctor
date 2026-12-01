@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_temp_bird_book",
-    "path":"sprites/spr_temp_bird_book/spr_temp_bird_book.yy",
+    "name":"spr_temp_map",
+    "path":"sprites/spr_temp_map/spr_temp_map.yy",
   },
   "spriteMaskId":null,
   "visible":true,

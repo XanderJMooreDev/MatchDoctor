@@ -44,13 +44,7 @@ check_pause = function() {
 			pause_type = "Unpaused";
 			obj_bird_menu_manager.menu_open = false;
 			
-			with (obj_bird_menu_button) {
-				instance_destroy();
-			}
-			
-			with (obj_menu_close_button) {
-				instance_destroy();
-			}
+			delete_pause_buttons();
 			
 			with (obj_tutorial_manager) {
 				instance_destroy();
