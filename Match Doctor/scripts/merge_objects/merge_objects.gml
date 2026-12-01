@@ -9,12 +9,13 @@ function merge_objects(placed_block, merging_blocks){
 	
 	// Checks the number of blocks needed to merge that type of block, 
 	// then sees if the amount of instances of that type are less then 
-	// the needed amount.	
+	// the needed amount. Also 
 	if ((placed_block.merge_amount <= (instance_number(placed_block)+1)) != true){
 		return placed_block;
 	}
-	// Starts tracking the blocks to merge if there are more then 2 needed
-	if (placed_block.merge_amount > 2){
+	// Starts tracking the blocks to merge if there are more then 2 needed, then 
+	// if the stages for the birds are the same 
+	if ((placed_block.merge_amount > 2) && (placed_block.stage == merging_blocks.stage)){
 		for (var i = 0; i < placed_block.merge_amount - 2; i += 1)
 			{
 				// Deactivates the current block in the array to avoid when using
@@ -26,7 +27,7 @@ function merge_objects(placed_block, merging_blocks){
 				// Starts to check if the blocks are close enough together to merge.
 				// If they are, adds that block to the array and begins the loop again
 				if ((point_distance(blocks_to_merge[0].x, blocks_to_merge[0].y, 
-					nearest_block.x, nearest_block.y) < 150) && (held_type == merging_blocks.type)){
+					nearest_block.x, nearest_block.y) < 180) && (held_type == merging_blocks.type)){
 					array_push(blocks_to_merge, nearest_block);
 				// If not, reactivates all of the blocks and sends back the original
 				} else {

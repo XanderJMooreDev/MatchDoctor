@@ -80,7 +80,7 @@ function scr_press_e(){
 				{
 					// Checks how the actual distance the dropped block is to the 
 					// nearest block of the same type. 
-					if (point_distance(drop_x, drop_y, nearest_block.x, nearest_block.y) < 96)
+					if (point_distance(drop_x, drop_y, nearest_block.x, nearest_block.y) < 120)
 					{
 						temp_block = held_block;
 						if (held_type == "Hartman") {

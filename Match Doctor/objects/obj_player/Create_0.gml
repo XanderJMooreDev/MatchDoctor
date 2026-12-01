@@ -28,7 +28,7 @@ obj_nest, obj_tree1, obj_tree2 ];
 
 // Variables needed for general block moving
 is_Holding = false;
-held_Block = noone;
+held_block = noone;
 facing = "left";
 nearest_block = noone;
 
