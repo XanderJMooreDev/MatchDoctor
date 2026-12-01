@@ -57,12 +57,14 @@ create_pause_buttons = function() {
 	instance_create_layer(-100, - 1000, "UI", obj_bird_menu_button);
 	instance_create_layer(-100, - 1000, "UI", obj_tutorial_menu_button);
 	instance_create_layer(-100, - 1000, "UI", obj_home_menu_button);
+	instance_create_layer(-100, - 1000, "UI", obj_placement_menu_button);
 }
 
 delete_pause_buttons = function() {
 	instance_destroy(obj_bird_menu_button);
 	instance_destroy(obj_tutorial_menu_button);
 	instance_destroy(obj_home_menu_button);
+	instance_destroy(obj_placement_menu_button);
 }
 
 select_bird = function(block) {
